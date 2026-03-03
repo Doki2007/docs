@@ -1,0 +1,67 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Jamir Garro Portfolio",
+  "theme": "palm",
+  "colors": {
+    "primary": "#CCCCFE",
+    "light": "#E6E6FE",
+    "dark": "#9B9BFD"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/Doki2007/Portfolio"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/Doki2007/Portfolio"
+    }
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Overview",
+        "pages": [
+          "introduction",
+          "getting-started"
+        ]
+      },
+      {
+        "group": "Components",
+        "pages": [
+          "components/hero",
+          "components/about",
+          "components/projects",
+          "components/contact",
+          "components/navbar",
+          "components/footer"
+        ]
+      },
+      {
+        "group": "Customization",
+        "pages": [
+          "customization/styling",
+          "customization/content",
+          "customization/theme"
+        ]
+      },
+      {
+        "group": "Deployment",
+        "pages": [
+          "deployment/build",
+          "deployment/vercel",
+          "deployment/netlify"
+        ]
+      },
+      {
+        "group": "Development",
+        "pages": [
+          "development/structure",
+          "development/setup",
+          "development/scripts"
+        ]
+      }
+    ]
+  }
+}
